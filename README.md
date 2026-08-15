@@ -6,11 +6,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=950&lines=Building+AI-powered+applications;Amazon+ML+Summer+School+2026+Participant;Google+Cloud+Arcade+Facilitator+Program+2026;Exploring+Machine+Learning+and+AI;Java+%7C+Python+%7C+PyTorch+%7C+FastAPI;Turning+ideas+into+intelligent+systems."/>
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=clarkf19&label=Profile%20Views&color=0e75b6&style=flat"/>
-<img src="https://img.shields.io/github/followers/clarkf19?style=flat&logo=github"/>
-</p>
-
 </div>
 
 ---
@@ -29,6 +24,14 @@ ClarkFernandes@github:~$
 ├── Computer Vision
 └── Software Engineering
 
+📜 Certifications
+├── Machine Learning Specialization — Stanford University
+├── Advanced Learning Algorithms — Stanford University
+├── Supervised Machine Learning: Regression and Classification — Stanford University
+├── Unsupervised Learning, Recommenders, Reinforcement Learning — Stanford University
+├── Getting Started with Deep Learning — NVIDIA
+└── Enhancing Soft Skills and Personality — NPTEL
+
 🚀 Currently
 ├── Amazon ML Summer School 2026 Participant
 ├── Google Cloud Arcade Facilitator Program 2026
@@ -38,7 +41,6 @@ ClarkFernandes@github:~$
 
 🎯 Goal
 └── Summer 2027 Software Engineering / AI/ML Internship
-```
 
 ---
 
