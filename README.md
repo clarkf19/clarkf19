@@ -6,6 +6,10 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=950&lines=Building+AI-powered+applications;Amazon+ML+Summer+School+2026+Participant;Exploring+Machine+Learning+and+AI;Java+%7C+Python+%7C+PyTorch+%7C+FastAPI;Turning+ideas+into+intelligent+systems."/>
 
+<p align="center">
+<img src="https://img.shields.io/badge/Amazon%20ML%20Summer%20School-2026-FF9900?style=for-the-badge&logo=amazon&logoColor=white"/>
+</p>
+
 </div>
 
 ---
@@ -33,7 +37,6 @@ ClarkFernandes@github:~$
 └── Enhancing Soft Skills and Personality — NPTEL
 
 🚀 Currently
-├── Amazon ML Summer School 2026 Participant
 ├── Building AI-powered applications
 ├── Implementing Deep Learning projects
 └── Solving Data Structures & Algorithms
@@ -46,7 +49,7 @@ ClarkFernandes@github:~$
 
 # 🌟 Highlights
 
-- 🤖 Amazon ML Summer School 2026 Participant
+- 🏆 Amazon ML Summer School 2026 Participant — an integrated ML program by Amazon (Jul–Aug 2026)
 - 😴 Implemented an Early Driver Drowsiness Detection System using CNN-LSTM and EfficientNet-B0
 - 🎓 Certified in **Supervised Machine Learning: Regression and Classification** (Stanford University & DeepLearning.AI)
 - ⚡ NVIDIA Fundamentals of Deep Learning
@@ -58,8 +61,10 @@ ClarkFernandes@github:~$
 
 | Program / Certification | Status |
 |--------------------------|--------|
-| 🤖 Amazon ML Summer School 2026 | 🚀 Participant |
+| 🏆 Amazon ML Summer School 2026 | 🚀 Participant |
 | 🎓 Supervised Machine Learning: Regression and Classification (Stanford University & DeepLearning.AI) | ✅ Completed |
+| 🎓 Advanced Learning Algorithms (Stanford University & DeepLearning.AI) | ✅ Completed |
+| 🎓 Unsupervised Learning, Recommenders, Reinforcement Learning (Stanford University & DeepLearning.AI) | ✅ Completed |
 | ⚡ NVIDIA Fundamentals of Deep Learning | ✅ Completed |
 
 ---
@@ -141,7 +146,6 @@ Full-stack web application for managing books, members and borrowing.
 
 - ✅ Amazon ML Summer School
 - 📚 Strengthen Machine Learning fundamentals
-- 💻 Reach 300+ LeetCode problems
 - 🚀 Build production-ready AI applications
 
 ---
