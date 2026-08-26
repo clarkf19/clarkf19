@@ -4,7 +4,7 @@
 
 ### 💻 Computer Engineering Undergraduate • 🤖 AI/ML Enthusiast • 📊 Aspiring Machine Learning Engineer
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=950&lines=Building+AI-powered+applications;Amazon+ML+Summer+School+2026+Participant;Google+Cloud+Arcade+Facilitator+Program+2026;Exploring+Machine+Learning+and+AI;Java+%7C+Python+%7C+PyTorch+%7C+FastAPI;Turning+ideas+into+intelligent+systems."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=950&lines=Building+AI-powered+applications;Amazon+ML+Summer+School+2026+Participant;Exploring+Machine+Learning+and+AI;Java+%7C+Python+%7C+PyTorch+%7C+FastAPI;Turning+ideas+into+intelligent+systems."/>
 
 </div>
 
@@ -34,20 +34,19 @@ ClarkFernandes@github:~$
 
 🚀 Currently
 ├── Amazon ML Summer School 2026 Participant
-├── Google Cloud Arcade Facilitator Program 2026
 ├── Building AI-powered applications
 ├── Implementing Deep Learning projects
 └── Solving Data Structures & Algorithms
 
 🎯 Goal
 └── Summer 2027 Software Engineering / AI/ML Internship
+```
 
 ---
 
 # 🌟 Highlights
 
 - 🤖 Amazon ML Summer School 2026 Participant
-- ☁️ Google Cloud Arcade Facilitator Program 2026
 - 😴 Implemented an Early Driver Drowsiness Detection System using CNN-LSTM and EfficientNet-B0
 - 🎓 Certified in **Supervised Machine Learning: Regression and Classification** (Stanford University & DeepLearning.AI)
 - ⚡ NVIDIA Fundamentals of Deep Learning
@@ -60,7 +59,6 @@ ClarkFernandes@github:~$
 | Program / Certification | Status |
 |--------------------------|--------|
 | 🤖 Amazon ML Summer School 2026 | 🚀 Participant |
-| ☁️ Google Cloud Arcade Facilitator Program 2026 | 🚀 Participant |
 | 🎓 Supervised Machine Learning: Regression and Classification (Stanford University & DeepLearning.AI) | ✅ Completed |
 | ⚡ NVIDIA Fundamentals of Deep Learning | ✅ Completed |
 
@@ -142,7 +140,6 @@ Full-stack web application for managing books, members and borrowing.
 # 🎯 2026 Roadmap
 
 - ✅ Amazon ML Summer School
-- ✅ Google Cloud Arcade Facilitator Program
 - 📚 Strengthen Machine Learning fundamentals
 - 💻 Reach 300+ LeetCode problems
 - 🚀 Build production-ready AI applications
