@@ -1,6 +1,6 @@
 <!-- ================================ HEADER ================================ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:1E3A8A,100:2563EB&height=200&section=header&text=Clark%20Fernandes&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20%E2%80%A2%20Competitive%20Programmer%20%E2%80%A2%20Computer%20Engineering%20%40%20SPIT%20%E2%80%9928&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Clark Fernandes"/>
+  <img src="assets/header.svg" width="100%" alt="Clark Fernandes — AI/ML Engineer in the making · Competitive Programmer · Computer Engineering @ SPIT ’28"/>
 </p>
 
 <p align="center">
@@ -111,25 +111,25 @@ goal:      Summer 2027 Software Engineering / AI-ML Internship 🎯
   </tr>
   <tr>
     <td rowspan="3"><img src="https://img.shields.io/badge/Fortinet-EE3124?style=flat-square&logo=fortinet&logoColor=white"/></td>
-    <td>FortiGate 7.6 Operator</td>
+    <td><a href="https://www.linkedin.com/in/clark-fernandes-2414b3314/overlay/Certifications/1141340558/treasury/?profileId=ACoAAE_OwJEB5y-5hP36Fw8mqdJcYgeqJUythE0">FortiGate 7.6 Operator</a> <sub>(NSE 3)</sub></td>
     <td>Sep 2026</td>
   </tr>
   <tr>
-    <td>Introduction to Next Generation Firewall 1.0</td>
+    <td><a href="https://www.linkedin.com/in/clark-fernandes-2414b3314/overlay/Certifications/526951153/treasury/?profileId=ACoAAE_OwJEB5y-5hP36Fw8mqdJcYgeqJUythE0">Introduction to Next Generation Firewall 1.0</a> <sub>(NSE 2)</sub></td>
     <td>Sep 2026</td>
   </tr>
   <tr>
-    <td>Cybersecurity &amp; Cloud Fundamentals 1.0 (Fortinet NSE 1)</td>
+    <td><a href="https://www.linkedin.com/in/clark-fernandes-2414b3314/overlay/Certifications/438467471/treasury/?profileId=ACoAAE_OwJEB5y-5hP36Fw8mqdJcYgeqJUythE0">Cybersecurity &amp; Cloud Fundamentals 1.0</a> <sub>(NSE 1)</sub></td>
     <td>Sep 2026</td>
   </tr>
   <tr>
     <td><img src="https://img.shields.io/badge/Amazon-FF9900?style=flat-square"/></td>
-    <td>Amazon ML Summer School 2026</td>
+    <td><a href="https://www.linkedin.com/in/clark-fernandes-2414b3314/overlay/Certifications/893147720/treasury/?profileId=ACoAAE_OwJEB5y-5hP36Fw8mqdJcYgeqJUythE0">Amazon ML Summer School 2026</a></td>
     <td>Aug 2026</td>
   </tr>
   <tr>
     <td><img src="https://img.shields.io/badge/NPTEL-1F4E79?style=flat-square"/></td>
-    <td>Enhancing Soft Skills and Personality — <b>Elite</b></td>
+    <td><a href="https://www.linkedin.com/in/clark-fernandes-2414b3314/overlay/Certifications/1876235809/treasury/?profileId=ACoAAE_OwJEB5y-5hP36Fw8mqdJcYgeqJUythE0">Enhancing Soft Skills and Personality</a> — <b>Elite</b></td>
     <td>Apr 2026</td>
   </tr>
   <tr>
@@ -138,6 +138,14 @@ goal:      Summer 2027 Software Engineering / AI-ML Internship 🎯
     <td>Mar 2026</td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/clark-fernandes-2414b3314/overlay/Certifications/438467471/treasury/?profileId=ACoAAE_OwJEB5y-5hP36Fw8mqdJcYgeqJUythE0"><img src="assets/fortinet-nse1.png" height="110" alt="Fortinet NSE 1 — Cybersecurity and Cloud Fundamentals"/></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/clark-fernandes-2414b3314/overlay/Certifications/526951153/treasury/?profileId=ACoAAE_OwJEB5y-5hP36Fw8mqdJcYgeqJUythE0"><img src="assets/fortinet-nse2.png" height="110" alt="Fortinet NSE 2 — Introduction to the NextGen Firewall"/></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/clark-fernandes-2414b3314/overlay/Certifications/1141340558/treasury/?profileId=ACoAAE_OwJEB5y-5hP36Fw8mqdJcYgeqJUythE0"><img src="assets/fortinet-nse3.png" height="110" alt="Fortinet NSE 3 — FortiGate Operator v7.6"/></a>
+</p>
 
 <!-- =============================== TECH STACK =============================== -->
 ## ⚡ Tech Stack

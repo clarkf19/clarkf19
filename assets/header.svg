@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Clark Fernandes — AI/ML Engineer in the making, Competitive Programmer, Computer Engineering at SPIT ’28">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.55" stop-color="#0B1E4F"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#DBEAFE"/>
+      <stop offset="1" stop-color="#93C5FD"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card"><rect width="1200" height="330" rx="20"/></clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+      .up   { opacity: 0; animation: up 0.9s cubic-bezier(.2,.7,.2,1) forwards; }
+      .d1 { animation-delay: .10s } .d2 { animation-delay: .35s } .d3 { animation-delay: .60s } .d4 { animation-delay: .85s }
+      @keyframes up { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: translateY(0) } }
+      .node { animation: pulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes pulse { 0%,100% { opacity: .55; transform: scale(.85) } 50% { opacity: 1; transform: scale(1.15) } }
+      .edge { stroke: #60A5FA; stroke-opacity: .22; stroke-width: 1.2; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0 } }
+      .twinkle { animation: tw 4s ease-in-out infinite; }
+      @keyframes tw { 0%,100% { opacity: .15 } 50% { opacity: .8 } }
+      .drift { animation: drift 14s ease-in-out infinite alternate; }
+      @keyframes drift { from { transform: translate(0,0) } to { transform: translate(-60px,25px) } }
+      .drift2 { animation: drift2 18s ease-in-out infinite alternate; }
+      @keyframes drift2 { from { transform: translate(0,0) } to { transform: translate(70px,-20px) } }
+      .sweep { animation: sweep 7s ease-in-out infinite; }
+      @keyframes sweep { 0% { transform: translateX(-500px) } 60%,100% { transform: translateX(1500px) } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <!-- background -->
+    <rect width="1200" height="330" fill="url(#bg)"/>
+    <rect width="1200" height="330" fill="url(#grid)"/>
+    <circle class="drift" cx="1000" cy="90" r="260" fill="url(#glowA)"/>
+    <circle class="drift2" cx="160" cy="300" r="240" fill="url(#glowB)"/>
+
+    <!-- stars -->
+    <g fill="#BFDBFE">
+      <circle class="twinkle" cx="610" cy="40" r="1.6"/>
+      <circle class="twinkle" cx="700" cy="290" r="1.4" style="animation-delay:1.2s"/>
+      <circle class="twinkle" cx="540" cy="300" r="1.2" style="animation-delay:2.1s"/>
+      <circle class="twinkle" cx="760" cy="30" r="1.3" style="animation-delay:.6s"/>
+      <circle class="twinkle" cx="470" cy="28" r="1.1" style="animation-delay:2.8s"/>
+      <circle class="twinkle" cx="1160" cy="300" r="1.5" style="animation-delay:1.7s"/>
+      <circle class="twinkle" cx="35" cy="40" r="1.2" style="animation-delay:3.1s"/>
+    </g>
+
+    <!-- neural network -->
+    <g>
+      <!-- layer 1 -> layer 2 -->
+      <path class="edge" d="M820 95L960 70M820 95L960 135M820 95L960 200M820 95L960 265
+                            M820 165L960 70M820 165L960 135M820 165L960 200M820 165L960 265
+                            M820 235L960 70M820 235L960 135M820 235L960 200M820 235L960 265"/>
+      <!-- layer 2 -> layer 3 -->
+      <path class="edge" d="M960 70L1100 130M960 135L1100 130M960 200L1100 130M960 265L1100 130
+                            M960 70L1100 205M960 135L1100 205M960 200L1100 205M960 265L1100 205"/>
+
+      <!-- signals -->
+      <g fill="#E0F2FE" filter="url(#soft)">
+        <circle r="3.2"><animateMotion dur="2.4s" repeatCount="indefinite" path="M820 95L960 135L1100 205"/></circle>
+        <circle r="3.2"><animateMotion dur="2.8s" begin="0.8s" repeatCount="indefinite" path="M820 235L960 200L1100 130"/></circle>
+        <circle r="3.2"><animateMotion dur="2.2s" begin="1.5s" repeatCount="indefinite" path="M820 165L960 70L1100 130"/></circle>
+        <circle r="3.2"><animateMotion dur="3s" begin="0.4s" repeatCount="indefinite" path="M820 165L960 265L1100 205"/></circle>
+      </g>
+
+      <!-- nodes -->
+      <g fill="#0B1E4F" stroke="#60A5FA" stroke-width="2.2" filter="url(#soft)">
+        <circle class="node" cx="820" cy="95"  r="9"/>
+        <circle class="node" cx="820" cy="165" r="9" style="animation-delay:.4s"/>
+        <circle class="node" cx="820" cy="235" r="9" style="animation-delay:.8s"/>
+        <circle class="node" cx="960" cy="70"  r="9" style="animation-delay:.2s"/>
+        <circle class="node" cx="960" cy="135" r="9" style="animation-delay:.6s"/>
+        <circle class="node" cx="960" cy="200" r="9" style="animation-delay:1s"/>
+        <circle class="node" cx="960" cy="265" r="9" style="animation-delay:1.4s"/>
+        <circle class="node" cx="1100" cy="130" r="11" stroke="#93C5FD" style="animation-delay:.3s"/>
+        <circle class="node" cx="1100" cy="205" r="11" stroke="#93C5FD" style="animation-delay:.9s"/>
+      </g>
+    </g>
+
+    <!-- text -->
+    <text class="mono up d1" x="64" y="88" font-size="18" fill="#60A5FA" letter-spacing="1">~/clark $ whoami</text>
+    <text class="sans up d2" x="60" y="164" font-size="72" font-weight="800" fill="url(#name)" letter-spacing="-1">Clark Fernandes</text>
+    <text class="sans up d3" x="64" y="210" font-size="22" font-weight="600" fill="#CBD5E1">AI/ML Engineer in the making  ·  Competitive Programmer</text>
+    <text class="sans up d3" x="64" y="242" font-size="20" fill="#94A3B8">Computer Engineering @ SPIT ’28  ·  Mumbai, India</text>
+    <g class="up d4">
+      <text class="mono" x="64" y="288" font-size="17" fill="#93C5FD">&gt; building intelligent systems<tspan class="cursor" fill="#E0F2FE">▌</tspan></text>
+    </g>
+
+    <!-- light sweep -->
+    <g transform="skewX(-20)"><rect class="sweep" x="0" y="-40" width="320" height="410" fill="url(#shine)"/></g>
+
+    <!-- border -->
+    <rect x="1" y="1" width="1198" height="328" rx="19" fill="none" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="2"/>
+  </g>
+</svg>
