@@ -1,179 +1,263 @@
-<div align="center">
-
-# 👋 Hi, I'm Clark Fernandes
-
-### 💻 Computer Engineering Undergraduate • 🤖 AI/ML Enthusiast • 📊 Aspiring Machine Learning Engineer
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=950&lines=Building+AI-powered+applications;Amazon+ML+Summer+School+2026+Participant;Exploring+Machine+Learning+and+AI;Java+%7C+Python+%7C+PyTorch+%7C+FastAPI;Turning+ideas+into+intelligent+systems."/>
-
+<!-- ================================ HEADER ================================ -->
 <p align="center">
-<img src="https://img.shields.io/badge/Amazon%20ML%20Summer%20School-2026-FF9900?style=for-the-badge&logo=amazon&logoColor=white"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:5B2EFF,100:00F5FF&height=230&section=header&text=Clark%20Fernandes&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20%E2%80%A2%20Competitive%20Programmer%20%E2%80%A2%20Computer%20Engineering%20%40%20SPIT%20%E2%80%9928&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Clark Fernandes"/>
 </p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/clarkf19">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=720&lines=%F0%9F%8F%86+8th+%7C+Top+10+%40+IBM+Db2Hack+2026;%F0%9F%8E%93+Amazon+ML+Summer+School+%E2%80%9926;%F0%9F%9A%80+Flipkart+GRiD+8.0+Semifinalist;%E2%9A%94%EF%B8%8F+Pupil+%40+Codeforces+%7C+500%2B+LeetCode;%F0%9F%A4%96+Turning+ideas+into+intelligent+systems." alt="Typing SVG"/>
+  </a>
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Codeforces-Pupil-008000?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/badge/LeetCode-500%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/badge/Amazon%20ML%20Summer%20School-2026-FF9900?style=for-the-badge&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/badge/IBM%20Db2Hack-Top%2010-0F62FE?style=for-the-badge&labelColor=1a1b27"/>
+  <img src="https://komarev.com/ghpvc/?username=clarkf19&style=for-the-badge&color=7F00FF&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
 
-# 🧠 About Me
+<!-- ================================ ABOUT ================================ -->
+## 👨‍💻 About Me
 
-```text
-ClarkFernandes@github:~$
+```yaml
+clark@github:~$ cat about.yml
 
-🎓 B.Tech Computer Engineering @ SPIT
-📍 Mumbai, India
-
-🤖 Interested In
-├── Artificial Intelligence
-├── Machine Learning
-├── Computer Vision
-└── Software Engineering
-
-📜 Certifications
-├── Machine Learning Specialization — Stanford University
-├── Advanced Learning Algorithms — Stanford University
-├── Supervised Machine Learning: Regression and Classification — Stanford University
-├── Unsupervised Learning, Recommenders, Reinforcement Learning — Stanford University
-├── Getting Started with Deep Learning — NVIDIA
-└── Enhancing Soft Skills and Personality — NPTEL
-
-🚀 Currently
-├── Building AI-powered applications
-├── Implementing Deep Learning projects
-└── Solving Data Structures & Algorithms
-
-🎯 Goal
-└── Summer 2027 Software Engineering / AI/ML Internship
+name:      Clark Fernandes
+education: B.Tech Computer Engineering @ Sardar Patel Institute of Technology (SPIT), '28
+location:  Mumbai, India 🇮🇳
+focus:     [Machine Learning, Deep Learning, Computer Vision, Generative AI, Software Engineering]
+currently:
+  - Building AI-powered applications
+  - Implementing deep learning projects
+  - Grinding DSA on Codeforces & LeetCode
+goal:      Summer 2027 Software Engineering / AI-ML Internship 🎯
 ```
 
----
+<!-- ============================= ACHIEVEMENTS ============================= -->
+## 🏆 Achievements
 
-# 🌟 Highlights
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>🥇</h3>
+      <b>IBM Db2Hack 2026</b><br/>
+      <sub>8th place · <b>Top 10</b> of 5,000+ registrations<br/>Built <a href="https://github.com/clarkf19/hotel-ops-copilot">Hotel Ops Copilot</a> &amp; pitched it live to the IBM jury</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🎓</h3>
+      <b>Amazon ML Summer School 2026</b><br/>
+      <sub>Selected in the <b>top 3,000</b> of 1.34 lakh+ registrations</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🚀</h3>
+      <b>Flipkart GRiD 8.0</b><br/>
+      <sub><b>Semifinalist</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <h3>⚔️</h3>
+      <b>Codeforces</b><br/>
+      <sub><b>Pupil</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🧩</h3>
+      <b>LeetCode</b><br/>
+      <sub><b>500+</b> problems solved</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>📜</h3>
+      <b>12 Certifications</b><br/>
+      <sub>Stanford · U-Michigan · Fortinet · Amazon · NVIDIA · NPTEL</sub>
+    </td>
+  </tr>
+</table>
 
-- 🏆 Amazon ML Summer School 2026 Participant — an integrated ML program by Amazon (Jul–Aug 2026)
-- 😴 Implemented an Early Driver Drowsiness Detection System using CNN-LSTM and EfficientNet-B0
-- 🎓 Certified in **Supervised Machine Learning: Regression and Classification** (Stanford University & DeepLearning.AI)
-- ⚡ NVIDIA Fundamentals of Deep Learning
-- 🚀 Building AI-powered applications using PyTorch, FastAPI and Next.js
+<!-- ============================ CERTIFICATIONS ============================ -->
+## 📜 Licenses & Certifications
 
----
+<table>
+  <tr>
+    <th>Issuer</th>
+    <th>Certification</th>
+    <th>Issued</th>
+  </tr>
+  <tr>
+    <td rowspan="4"><img src="https://img.shields.io/badge/Stanford%20%C3%97%20DeepLearning.AI-8C1515?style=flat-square&logo=coursera&logoColor=white"/></td>
+    <td>🌟 <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/7YEIJEZ5J833"><b>Machine Learning Specialization</b></a></td>
+    <td>Aug 2026</td>
+  </tr>
+  <tr>
+    <td>↳ <a href="https://www.coursera.org/account/accomplishments/records/SOD5VZD50TWJ">Unsupervised Learning, Recommenders, Reinforcement Learning</a></td>
+    <td>Aug 2026</td>
+  </tr>
+  <tr>
+    <td>↳ <a href="https://www.coursera.org/account/accomplishments/records/LW7KX8X4HM29">Advanced Learning Algorithms</a></td>
+    <td>Jul 2026</td>
+  </tr>
+  <tr>
+    <td>↳ Supervised Machine Learning: Regression and Classification</td>
+    <td>2026</td>
+  </tr>
+  <tr>
+    <td rowspan="2"><img src="https://img.shields.io/badge/University%20of%20Michigan-00274C?style=flat-square&logo=coursera&logoColor=FFCB05"/></td>
+    <td><a href="https://www.coursera.org/account/accomplishments/records/FAYFKFNCWH7H">Applied Plotting, Charting &amp; Data Representation in Python</a></td>
+    <td>Oct 2026</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.coursera.org/account/accomplishments/records/6Q20N22X0WVM">Introduction to Data Science in Python</a></td>
+    <td>Sep 2026</td>
+  </tr>
+  <tr>
+    <td rowspan="3"><img src="https://img.shields.io/badge/Fortinet-EE3124?style=flat-square&logo=fortinet&logoColor=white"/></td>
+    <td>FortiGate 7.6 Operator</td>
+    <td>Sep 2026</td>
+  </tr>
+  <tr>
+    <td>Introduction to Next Generation Firewall 1.0</td>
+    <td>Sep 2026</td>
+  </tr>
+  <tr>
+    <td>Cybersecurity &amp; Cloud Fundamentals 1.0 (Fortinet NSE 1)</td>
+    <td>Sep 2026</td>
+  </tr>
+  <tr>
+    <td><img src="https://img.shields.io/badge/Amazon-FF9900?style=flat-square"/></td>
+    <td>Amazon ML Summer School 2026</td>
+    <td>Aug 2026</td>
+  </tr>
+  <tr>
+    <td><img src="https://img.shields.io/badge/NPTEL-1F4E79?style=flat-square"/></td>
+    <td>Enhancing Soft Skills and Personality — <b>Elite</b></td>
+    <td>Apr 2026</td>
+  </tr>
+  <tr>
+    <td><img src="https://img.shields.io/badge/NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white"/></td>
+    <td>Getting Started with Deep Learning</td>
+    <td>—</td>
+  </tr>
+</table>
 
-# 🏅 Programs & Certifications
+<!-- =============================== TECH STACK =============================== -->
+## ⚡ Tech Stack
 
-| Program / Certification | Status |
-|--------------------------|--------|
-| 🏆 Amazon ML Summer School 2026 | 🚀 Participant |
-| 🎓 Supervised Machine Learning: Regression and Classification (Stanford University & DeepLearning.AI) | ✅ Completed |
-| 🎓 Advanced Learning Algorithms (Stanford University & DeepLearning.AI) | ✅ Completed |
-| 🎓 Unsupervised Learning, Recommenders, Reinforcement Learning (Stanford University & DeepLearning.AI) | ✅ Completed |
-| ⚡ NVIDIA Fundamentals of Deep Learning | ✅ Completed |
-
----
-
-# ⚡ Tech Stack
-
-## 👨‍💻 Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,c,js,ts"/>
+<p align="center"><b>Languages</b><br/>
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts&theme=dark"/>
 </p>
 
-## 🌐 Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,html,css,tailwind,docker,git,github,vscode"/>
+<p align="center"><b>AI / ML</b><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark"/><br/>
+  <img src="https://img.shields.io/badge/XGBoost-1a1b27?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LangChain-1a1b27?style=flat-square&logo=langchain&logoColor=00F5FF"/>
+  <img src="https://img.shields.io/badge/SentenceTransformers-1a1b27?style=flat-square&logo=huggingface&logoColor=FFD21E"/>
+  <img src="https://img.shields.io/badge/FAISS-1a1b27?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ChromaDB-1a1b27?style=flat-square"/>
 </p>
 
-## 🗄️ Databases
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase"/>
+<p align="center"><b>Web &amp; Tools</b><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,html,css,tailwind,docker,git,github,vscode&theme=dark"/>
 </p>
 
-## 🤖 AI / ML
-
-<p align="center">
-PyTorch • Scikit-learn • XGBoost • OpenCV • LangChain • SentenceTransformers • FAISS
+<p align="center"><b>Databases</b><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase&theme=dark"/>
 </p>
 
----
+<!-- ============================ FEATURED PROJECTS ============================ -->
+## 🚀 Featured Projects
 
-# 🚀 Featured Projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏨 <a href="https://github.com/clarkf19/hotel-ops-copilot">Hotel Ops Copilot</a></h3>
+      Governed multi-agent assistant that lets hotel staff query and act on their data in plain English — the AI proposes, Db2 decides, dry-runs and can undo. <b>Top 10 @ IBM Db2Hack 2026.</b><br/><br/>
+      <img src="https://img.shields.io/badge/IBM%20Db2-0F62FE?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Vector%20Search-7F00FF?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Multi--Agent-00B8D4?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/clarkf19/EduAgent">EduAgent</a></h3>
+      AI-powered personalized learning platform with RAG, PDF tutoring, adaptive quizzes, flashcards, mind maps and learning analytics.<br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/ChromaDB-5B2EFF?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>😴 Driver Drowsiness Detection</h3>
+      CNN-LSTM system using EfficientNet-B0 temporal facial embeddings for three-class vigilance prediction and early fatigue recognition.<br/><br/>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+      <img src="https://img.shields.io/badge/EfficientNet--B0-7F00FF?style=flat-square"/>
+      <img src="https://img.shields.io/badge/LSTM-00B8D4?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎬 <a href="https://github.com/clarkf19/CineMind-AI">CineMind AI</a></h3>
+      Semantic movie recommendation engine that turns moods, concepts and emotions into relevant picks using SentenceTransformers and FAISS vector search.<br/><br/>
+      <img src="https://img.shields.io/badge/SentenceTransformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+      <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏫 <a href="https://github.com/clarkf19/aether-mobile-app">Aether</a></h3>
+      AI-powered campus management platform with web, mobile and role-based workflows for students, faculty and administrators.<br/><br/>
+      <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 <a href="https://github.com/clarkf19/library-management-system">Library Management System</a></h3>
+      Full-stack app for managing books, members and borrowing, with role-based access, automated triggers and analytics dashboards.<br/><br/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Full--Stack-7F00FF?style=flat-square"/>
+    </td>
+  </tr>
+</table>
 
-## 🤖 EduAgent
-
-AI-powered personalized learning platform featuring Retrieval-Augmented Generation (RAG), PDF tutoring, adaptive quizzes, flashcards, mind maps and personalized learning analytics.
-
-**Tech:** Next.js • FastAPI • ChromaDB • Gemini • Docker • DigitalOcean
-
----
-
-## 😴 Driver Drowsiness Detection System
-
-Implemented a CNN-LSTM based driver drowsiness detection system using EfficientNet-B0 temporal facial embeddings for three-class vigilance prediction.
-
-**Tech:** PyTorch • OpenCV • EfficientNet-B0 • LSTM
-
----
-
-## 🎬 CineMind AI
-
-Semantic movie recommendation engine powered by SentenceTransformers and FAISS vector search.
-
----
-
-## 🏫 Aether
-
-AI-powered campus management platform.
-
----
-
-## 📚 Library Management System
-
-Full-stack web application for managing books, members and borrowing.
-
----
-
-# 🌱 Currently Learning
-
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Data Structures & Algorithms
-
----
-
-# 🎯 2026 Roadmap
-
-- ✅ Amazon ML Summer School
-- 📚 Strengthen Machine Learning fundamentals
-- 🚀 Build production-ready AI applications
-
----
-
-# 🌐 Connect With Me
+<!-- =============================== GITHUB STATS =============================== -->
+## 📊 GitHub Stats
 
 <p align="center">
-
-<a href="mailto:clarkfern13@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/clark-fernandes-2414b3314">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/clarkf19">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=clarkf19&theme=tokyonight" width="100%" alt="Profile details"/>
 </p>
 
----
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=clarkf19&theme=tokyonight" height="165" alt="Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=clarkf19&theme=tokyonight" height="165" alt="Most commit language"/>
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=clarkf19&theme=tokyonight&hide_border=true&ring=7F00FF&fire=00F5FF&currStreakLabel=00F5FF" alt="GitHub streak"/>
+</p>
 
-### 💡 *"Build things that solve real problems, and the learning will follow."*
+<!-- ================================ 2026 ================================ -->
+## 🎯 2026 Wrapped
 
-⭐ Thanks for visiting my profile!
+```diff
++ ✅ Amazon ML Summer School 2026 — completed
++ ✅ IBM Db2Hack 2026 — 8th place, Top 10 finalist
++ ✅ Flipkart GRiD 8.0 — Semifinalist
++ ✅ Codeforces Pupil · 500+ LeetCode problems
++ ✅ 12 certifications across ML, Data Science & Cybersecurity
+! 🚀 Next: Summer 2027 SWE / AI-ML internship
+```
 
-</div>
+<!-- ================================ CONNECT ================================ -->
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/clark-fernandes-2414b3314"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:clarkfern13@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/clarkf19"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
+
+<p align="center">
+  <i>💡 "Build things that solve real problems, and the learning will follow."</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:5B2EFF,100:7F00FF&height=120&section=footer" width="100%"/>
+</p>
