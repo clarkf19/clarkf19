@@ -1,11 +1,11 @@
 <!-- ================================ HEADER ================================ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:5B2EFF,100:00F5FF&height=230&section=header&text=Clark%20Fernandes&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20%E2%80%A2%20Competitive%20Programmer%20%E2%80%A2%20Computer%20Engineering%20%40%20SPIT%20%E2%80%9928&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Clark Fernandes"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:1E3A8A,100:2563EB&height=200&section=header&text=Clark%20Fernandes&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20%E2%80%A2%20Competitive%20Programmer%20%E2%80%A2%20Computer%20Engineering%20%40%20SPIT%20%E2%80%9928&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Clark Fernandes"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/clarkf19">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=720&lines=%F0%9F%8F%86+8th+%7C+Top+10+%40+IBM+Db2Hack+2026;%F0%9F%8E%93+Amazon+ML+Summer+School+%E2%80%9926;%F0%9F%9A%80+Flipkart+GRiD+8.0+Semifinalist;%E2%9A%94%EF%B8%8F+Pupil+%40+Codeforces+%7C+500%2B+LeetCode;%F0%9F%A4%96+Turning+ideas+into+intelligent+systems." alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=%F0%9F%8F%86+8th+%7C+Top+10+%40+IBM+Db2Hack+2026;%F0%9F%8E%93+Amazon+ML+Summer+School+%E2%80%9926;%F0%9F%9A%80+Flipkart+GRiD+8.0+Semifinalist;%E2%9A%94%EF%B8%8F+Pupil+%40+Codeforces+%7C+500%2B+LeetCode;%F0%9F%A4%96+Turning+ideas+into+intelligent+systems." alt="Typing SVG"/>
   </a>
 </p>
 
@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/LeetCode-500%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a1b27"/>
   <img src="https://img.shields.io/badge/Amazon%20ML%20Summer%20School-2026-FF9900?style=for-the-badge&labelColor=1a1b27"/>
   <img src="https://img.shields.io/badge/IBM%20Db2Hack-Top%2010-0F62FE?style=for-the-badge&labelColor=1a1b27"/>
-  <img src="https://komarev.com/ghpvc/?username=clarkf19&style=for-the-badge&color=7F00FF&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=clarkf19&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 <!-- ================================ ABOUT ================================ -->
@@ -97,8 +97,8 @@ goal:      Summer 2027 Software Engineering / AI-ML Internship 🎯
     <td>Jul 2026</td>
   </tr>
   <tr>
-    <td>↳ Supervised Machine Learning: Regression and Classification</td>
-    <td>2026</td>
+    <td>↳ <a href="https://www.coursera.org/account/accomplishments/records/27LUA011REK1">Supervised Machine Learning: Regression and Classification</a></td>
+    <td>Mar 2026</td>
   </tr>
   <tr>
     <td rowspan="2"><img src="https://img.shields.io/badge/University%20of%20Michigan-00274C?style=flat-square&logo=coursera&logoColor=FFCB05"/></td>
@@ -134,8 +134,8 @@ goal:      Summer 2027 Software Engineering / AI-ML Internship 🎯
   </tr>
   <tr>
     <td><img src="https://img.shields.io/badge/NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white"/></td>
-    <td>Getting Started with Deep Learning</td>
-    <td>—</td>
+    <td><a href="https://learn.nvidia.com/certificates?id=3MWp_nGmQmuD1SPV_EAUEg">Getting Started with Deep Learning</a></td>
+    <td>Mar 2026</td>
   </tr>
 </table>
 
@@ -149,7 +149,7 @@ goal:      Summer 2027 Software Engineering / AI-ML Internship 🎯
 <p align="center"><b>AI / ML</b><br/>
   <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark"/><br/>
   <img src="https://img.shields.io/badge/XGBoost-1a1b27?style=flat-square"/>
-  <img src="https://img.shields.io/badge/LangChain-1a1b27?style=flat-square&logo=langchain&logoColor=00F5FF"/>
+  <img src="https://img.shields.io/badge/LangChain-1a1b27?style=flat-square&logo=langchain&logoColor=60A5FA"/>
   <img src="https://img.shields.io/badge/SentenceTransformers-1a1b27?style=flat-square&logo=huggingface&logoColor=FFD21E"/>
   <img src="https://img.shields.io/badge/FAISS-1a1b27?style=flat-square"/>
   <img src="https://img.shields.io/badge/ChromaDB-1a1b27?style=flat-square"/>
@@ -172,15 +172,15 @@ goal:      Summer 2027 Software Engineering / AI-ML Internship 🎯
       <h3>🏨 <a href="https://github.com/clarkf19/hotel-ops-copilot">Hotel Ops Copilot</a></h3>
       Governed multi-agent assistant that lets hotel staff query and act on their data in plain English — the AI proposes, Db2 decides, dry-runs and can undo. <b>Top 10 @ IBM Db2Hack 2026.</b><br/><br/>
       <img src="https://img.shields.io/badge/IBM%20Db2-0F62FE?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Vector%20Search-7F00FF?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Multi--Agent-00B8D4?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Vector%20Search-2563EB?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Multi--Agent-0EA5E9?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/clarkf19/EduAgent">EduAgent</a></h3>
       AI-powered personalized learning platform with RAG, PDF tutoring, adaptive quizzes, flashcards, mind maps and learning analytics.<br/><br/>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/ChromaDB-5B2EFF?style=flat-square"/>
+      <img src="https://img.shields.io/badge/ChromaDB-1E3A8A?style=flat-square"/>
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
     </td>
   </tr>
@@ -190,8 +190,8 @@ goal:      Summer 2027 Software Engineering / AI-ML Internship 🎯
       CNN-LSTM system using EfficientNet-B0 temporal facial embeddings for three-class vigilance prediction and early fatigue recognition.<br/><br/>
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-      <img src="https://img.shields.io/badge/EfficientNet--B0-7F00FF?style=flat-square"/>
-      <img src="https://img.shields.io/badge/LSTM-00B8D4?style=flat-square"/>
+      <img src="https://img.shields.io/badge/EfficientNet--B0-2563EB?style=flat-square"/>
+      <img src="https://img.shields.io/badge/LSTM-0EA5E9?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
       <h3>🎬 <a href="https://github.com/clarkf19/CineMind-AI">CineMind AI</a></h3>
@@ -212,7 +212,7 @@ goal:      Summer 2027 Software Engineering / AI-ML Internship 🎯
       <h3>📚 <a href="https://github.com/clarkf19/library-management-system">Library Management System</a></h3>
       Full-stack app for managing books, members and borrowing, with role-based access, automated triggers and analytics dashboards.<br/><br/>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Full--Stack-7F00FF?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Full--Stack-2563EB?style=flat-square"/>
     </td>
   </tr>
 </table>
@@ -230,7 +230,7 @@ goal:      Summer 2027 Software Engineering / AI-ML Internship 🎯
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=clarkf19&theme=tokyonight&hide_border=true&ring=7F00FF&fire=00F5FF&currStreakLabel=00F5FF" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=clarkf19&theme=tokyonight&hide_border=true&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA" alt="GitHub streak"/>
 </p>
 
 <!-- ================================ 2026 ================================ -->
@@ -259,5 +259,5 @@ goal:      Summer 2027 Software Engineering / AI-ML Internship 🎯
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:5B2EFF,100:7F00FF&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:2563EB,50:1E3A8A,100:0F172A&height=120&section=footer" width="100%"/>
 </p>
